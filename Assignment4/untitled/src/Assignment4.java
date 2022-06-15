@@ -13,7 +13,7 @@ public class Assignment4 {
     }
 
     //------------------------------Prime Number identifier------------------------------
-    private static boolean getPrimeNumber (int num) {
+    private static boolean getPrimeNumber () {
         int n = getInputNumber();
         for (int i = 2; i < n; i++) {
             if (n % i == 0)
@@ -24,14 +24,14 @@ public class Assignment4 {
 
     //------------------------------Prints Whether or not a number is prime------------------------------
     private static void getPrimeResult () {
-        int num = getInputNumber();
-        if (num == 0 || num == 1) {
-            System.out.println("The number (" + num + ") I neither prime nor composite");
+        int k = getInputNumber();
+        if (k == 0 || k == 1) {
+            System.out.println("The number - " + k + " I neither prime nor composite");
         } else {
-            if (getPrimeNumber(num))
-                System.out.println("The entered number (" + num + ") is a prime number");
+            if(getPrimeNumber())
+                System.out.println("The entered number - " + k + " is a prime number");
             else
-                System.out.println("The entered number (" + num + ") is composite");
+                System.out.println("The entered number - " + k + " is composite");
         }
     }
 
