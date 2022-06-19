@@ -32,19 +32,19 @@ public class Assignment6 {
         int[] a = {34, 221, 23, 43};
         int toFind1 = 221;
         System.out.println("-----------------------------Find Index 1-----------------------------");
-        System.out.println("If the array contains the number: " + toFind1 + ", The result will be the index: 1.");
+        System.out.println("If the array contains the number: " + toFind1 + ", the result will be its index");
         for (int i = 0; i < a.length; i++) {
             if (a[i] == toFind1) {
-                System.out.println("The result is: " + i);
+                System.out.println("The index of the number " + toFind1 + " is: " + i);
             }
         }
 
         System.out.println("-----------------------------Find Index 0-----------------------------");
         int toFind0 = 34;
-        System.out.println("If the array contains the number: " + toFind0 + ", The result will be the index: 0.");
+        System.out.println("If the array contains the number: " + toFind0 + ", the result, will be its index");
         for (int i = 0; i < a.length; i++) {
             if (a[i] == toFind0) {
-                System.out.println("The result is: " + i);
+                System.out.println("The index of the number " + toFind0 + " is: " + i);
             }
         }
 
