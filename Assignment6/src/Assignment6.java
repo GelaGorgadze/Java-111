@@ -77,6 +77,22 @@ public class Assignment6 {
     }
 
 
+    /*
+     * დაწერეთ ფუნქცია private static int max(int[] a), რომელიც იღებს ინტების მასივს
+     * და აბრუნებს მასში მაქსიმალურ ელემენტს
+     */
+
+    private static int maxFinder() {
+        int[] a = {34, 221, 23, 43};
+        int num = a[0];
+        for (int i = 1; i < a.length; i++) {
+            if (a[i] > num) num = a[i];
+        }
+        System.out.println("Maximum number is: " + num);
+        return 0;
+    }
+
+
     //-------------------------------------------Main Function---------------------------------------
 
     public static void main(String[] args) {
@@ -89,5 +105,8 @@ public class Assignment6 {
         System.out.println("******** The current array contains numbers: 34, 221, 23, 43 *********");
         System.out.println("-------------------------------Find Min-------------------------------");
         minFinder();
+        System.out.println();
+        System.out.println("-------------------------------Find Max-------------------------------");
+        maxFinder();
     }
 }
