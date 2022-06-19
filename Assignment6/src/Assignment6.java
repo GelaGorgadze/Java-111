@@ -17,10 +17,38 @@ public class Assignment6 {
     }
 
 
+    /*
+     * 2. დაწერეთ ფუნქცია private static int findIndex(int[] a, int toFind),
+     * რომელიც იღებს ინტების მასივსა და რიცხვს.
+     * ამ ფუნქციამ უნდა დააბრუნოს გადმოცემული რიცხვი რომელ ინდექსზე დგას,
+     * თუ ასეთი რიცხვი არ არის მასივში მაშინ უნდა დააბრუნოს -1. მაგალითად:
+     * findIndex({34, 221, 23, 43}, 221) -> 1.
+     * findIndex({34, 221, 23, 43}, 34) -> 0.
+     * findIndex({34, 221, 23, 43}, 123) -> -1.
+     */
+
+    private static int findIndex() {
+        System.out.println("******** The current array contains numbers: 34, 221, 23, 43 *********");
+        int[] a = {34, 221, 23, 43};
+        int toFind1 = 221;
+        System.out.println("-----------------------------Find Index 1-----------------------------");
+        System.out.println("If the array contains the number: " + toFind1 + ", The result will be the index: 1.");
+        for (int i = 0; i < a.length; i++) {
+            if (a[i] == toFind1) {
+                System.out.println("The result is: " + i);
+            }
+        }
+        return 0;
+    }
+
+
     //-------------------------------------------Main Function---------------------------------------
 
     public static void main(String[] args) {
         System.out.println("--------------------------Average Calculator--------------------------");
         countAverage();
+        System.out.println();
+        System.out.println("------------------------------Find Index------------------------------");
+        findIndex();
     }
 }
