@@ -61,12 +61,33 @@ public class Assignment6 {
     }
 
 
+    /*
+     * დაწერეთ ფუნქცია private static int min(int[] a),
+     * რომელიც იღებს ინტების მასივს და აბრუნებს მასში მინიმალურ ელემენტს.
+     */
+
+    private static int minFinder() {
+        int[] a = {34, 221, 23, 43};
+        int num = a[0];
+        for (int i = 1; i < a.length; i++) {
+            if (a[i] < num) num = a[i];
+        }
+        System.out.println("Minimum number is: " + num);
+        return 0;
+    }
+
+
     //-------------------------------------------Main Function---------------------------------------
+
     public static void main(String[] args) {
         System.out.println("--------------------------Average Calculator--------------------------");
         countAverage();
         System.out.println();
         System.out.println("------------------------------Find Index------------------------------");
         findIndex();
+        System.out.println();
+        System.out.println("******** The current array contains numbers: 34, 221, 23, 43 *********");
+        System.out.println("-------------------------------Find Min-------------------------------");
+        minFinder();
     }
 }
