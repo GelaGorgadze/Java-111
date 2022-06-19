@@ -38,6 +38,15 @@ public class Assignment6 {
                 System.out.println("The result is: " + i);
             }
         }
+
+        System.out.println("-----------------------------Find Index 0-----------------------------");
+        int toFind0 = 34;
+        System.out.println("If the array contains the number: " + toFind0 + ", The result will be the index: 0.");
+        for (int i = 0; i < a.length; i++) {
+            if (a[i] == toFind0) {
+                System.out.println("The result is: " + i);
+            }
+        }
         return 0;
     }
 
