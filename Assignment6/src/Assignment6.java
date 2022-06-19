@@ -47,12 +47,21 @@ public class Assignment6 {
                 System.out.println("The result is: " + i);
             }
         }
+
+        System.out.println("----------------------------Find Index  -1----------------------------");
+        int toFindNeg1 = 123;
+        System.out.println("If the array contains the number: " + toFindNeg1 + ", The result will be the index: -1");
+        for (int i = 0; i < a.length; i++) {
+            if (a[i] == toFindNeg1) {
+                System.out.println("The result is: " + i);
+            }
+        }
+        System.out.println("The result is: -1");
         return 0;
     }
 
 
     //-------------------------------------------Main Function---------------------------------------
-
     public static void main(String[] args) {
         System.out.println("--------------------------Average Calculator--------------------------");
         countAverage();
