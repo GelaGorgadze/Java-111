@@ -22,6 +22,8 @@ public class Assignment7 {
         System.out.println();
     }
 
+
+    //-------------------------------- Calculates quantity of the positive elements in the array --------------------------------
     private static int countPositives(int[] a){
         int sum = 0;
         for (int j : a)
@@ -47,6 +49,7 @@ public class Assignment7 {
     }
 
 
+    //-------------------------------- Calculates quantity of the negative elements in the array --------------------------------
     private static int countNegatives(int[] a){
         int sum = 0;
         for(int elem: a)
@@ -70,6 +73,8 @@ public class Assignment7 {
         System.out.println();
     }
 
+
+    //-------------------------------- Calculates Sum of the positive elements in the array --------------------------------
     private static int positivesSum(int[] a){
         int positsum = 0;
         for(int elem: a)
@@ -93,6 +98,8 @@ public class Assignment7 {
         System.out.println();
     }
 
+
+    //-------------------------------- Calculates sum of the negative elements in the array --------------------------------
     private static int negativesSum(int[] a){
         int negatsum = 0;
         for (int elem: a)
@@ -101,6 +108,7 @@ public class Assignment7 {
 
         return negatsum;
     }
+
 
     // -------------------------------- Main Function --------------------------------
     public static void main(String[] args) {
