@@ -13,6 +13,7 @@ public class Assignment7 {
      * რომელიც აბრუნებს რიცხვს თუ რამდენი დადებითი ელემენტია გადაცემულ მასივში
      */
 
+    //--------------------------------Prints array and forewords --------------------------------
     private static void firstProblem() {
         System.out.println("-------------------------------- First Problem --------------------------------");
         int[] arr = {-1, 4, 10, -17, -21, 25, 20};
@@ -39,6 +40,7 @@ public class Assignment7 {
      რომელიც აბრუნებს რიცხვს თუ რამდენი უარყოფითი ელემენტია გადაცემულ მასივში
      */
 
+    //--------------------------------Prints array and forewords --------------------------------
     private static void secondProblem() {
         System.out.println("-------------------------------- Second Problem --------------------------------");
         int[] arr = {1, -5, 10, 3, -19, -17, 23};
@@ -64,6 +66,7 @@ public class Assignment7 {
      * რომელიც აბრუნებს გადაცემულ მასივში დადებითი ელემენტების ჯამს
      */
 
+    //--------------------------------Prints array and forewords --------------------------------
     private static void thirdProblem() {
         System.out.println("-------------------------------- Third Problem --------------------------------");
         int[] arr = {1, -5, 10, 3, -19, -17, 22, 37, -41};
@@ -89,6 +92,8 @@ public class Assignment7 {
     * რომელიც აბრუნებს გადაცემულ მასივში უარყოფითი ელემენტების ჯამს
     */
 
+
+    //--------------------------------Prints array and forewords --------------------------------
     private static void forthProblem() {
         System.out.println("-------------------------------- Forth Problem --------------------------------");
         int[] arr = {1, -5, 17, -3, -15, 29, 11, -21, 42};
