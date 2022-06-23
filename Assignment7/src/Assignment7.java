@@ -56,12 +56,39 @@ public class Assignment7 {
     }
 
 
+    /*
+     * დაწერეთ ფუნქცია private static int positivesSum(int[] a),
+     * რომელიც აბრუნებს გადაცემულ მასივში დადებითი ელემენტების ჯამს
+     */
+
+    private static void thirdProblem() {
+        System.out.println("-------------------------------- Third Problem --------------------------------");
+        int[] arr = {1, -5, 10, 3, -19, -17, 22, 37, -41};
+        printArray(arr);
+        int positsum = positivesSum(arr);
+        System.out.println("The sum of array's positive elements is: " + positsum);
+        System.out.println();
+    }
+
+    private static int positivesSum(int[] a){
+        int positsum = 0;
+        for(int elem: a)
+            if(elem > 0)
+                positsum += elem;
+
+        return positsum;
+    }
+
+    /*
+    * დაწერეთ ფუნქცია private static int negativesSum(int[] a),
+    * რომელიც აბრუნებს გადაცემულ მასივში უარყოფითი ელემენტების ჯამს
+    */
 
 
     // -------------------------------- Main Function --------------------------------
     public static void main(String[] args) {
     firstProblem();
     secondProblem();
-    
+    thirdProblem();
     }
 }
