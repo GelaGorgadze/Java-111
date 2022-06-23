@@ -35,6 +35,7 @@ public class Assignment7 {
     }
 
 
+
     /*
      * დაწერეთ ფუნქცია private static int countNegatives(int[] a),
      რომელიც აბრუნებს რიცხვს თუ რამდენი უარყოფითი ელემენტია გადაცემულ მასივში
