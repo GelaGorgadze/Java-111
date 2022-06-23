@@ -32,8 +32,36 @@ public class Assignment7 {
     }
 
 
+    /*
+     * დაწერეთ ფუნქცია private static int countNegatives(int[] a),
+     რომელიც აბრუნებს რიცხვს თუ რამდენი უარყოფითი ელემენტია გადაცემულ მასივში
+     */
+
+    private static void secondProblem() {
+        System.out.println("-------------------------------- Second Problem --------------------------------");
+        int[] arr = {1, -5, 10, 3, -19, -17, 23};
+        printArray(arr);
+        int negat = countNegatives(arr);
+        System.out.println("The current array has " + negat + " negative elements");
+        System.out.println();
+    }
+
+
+    private static int countNegatives(int[] a){
+        int sum = 0;
+        for(int elem: a)
+            if(elem < 0)
+                sum +=1;
+        return sum;
+    }
+
+
+
+
     // -------------------------------- Main Function --------------------------------
     public static void main(String[] args) {
     firstProblem();
+    secondProblem();
+    
     }
 }
