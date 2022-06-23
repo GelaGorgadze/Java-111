@@ -84,11 +84,29 @@ public class Assignment7 {
     * რომელიც აბრუნებს გადაცემულ მასივში უარყოფითი ელემენტების ჯამს
     */
 
+    private static void forthProblem() {
+        System.out.println("-------------------------------- Forth Problem --------------------------------");
+        int[] arr = {1, -5, 17, -3, -15, 29, 11, -21, 42};
+        printArray(arr);
+        int negatsum = negativesSum(arr);
+        System.out.println("The sum of array's positive elements is: " + negatsum);
+        System.out.println();
+    }
+
+    private static int negativesSum(int[] a){
+        int negatsum = 0;
+        for (int elem: a)
+            if (elem < 0)
+                negatsum += elem;
+
+        return negatsum;
+    }
 
     // -------------------------------- Main Function --------------------------------
     public static void main(String[] args) {
     firstProblem();
     secondProblem();
     thirdProblem();
+    forthProblem();
     }
 }
