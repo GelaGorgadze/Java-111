@@ -29,4 +29,35 @@ public class Assignment8 {
         System.out.println();
     }
 
+    /*
+     * შემოგვდის N. შემდეგ შემოგვდის N ცალი რიცხვი.
+     * დაბეჭდეთ ეს რიცხვები, შებრუნებული თანმიმდევრობით.
+     */
+
+    //--------------- Print list of Integers ---------------
+
+    private static void getIntegerList() {
+        System.out.println("--------------- First Problem ---------------");
+        System.out.print("to define the data structure's size ");
+        Stack<Integer> list = new Stack<>();
+        int n = getInputNumber();
+        System.out.println("To print current list of integers");
+        for (int i = 0; i < n; i++)
+            list.push(getInputNumber());
+
+        System.out.println("The current Stack includes numbers: ");
+        getStackOfIntegers(list);
+        System.out.println();
+        System.out.println("Backward list of the numbers is: ");
+        for (int i = 0; i < n; i++)
+            System.out.print(list.pop() + " ");
+        System.out.println();
+        System.out.println();
+    }
+
+
+    public static void main(String[] args) {
+        getIntegerList();
+    }
+
 }
