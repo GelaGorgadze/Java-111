@@ -38,12 +38,14 @@ public class Assignment8 {
 
     private static void getIntegerList() {
         System.out.println("--------------- First Problem ---------------");
-        System.out.print("to define the data structure's size ");
+        System.out.print("To define the data structure's size, ");
         Stack<Integer> list = new Stack<>();
         int n = getInputNumber();
-        System.out.println("To print current list of integers");
-        for (int i = 0; i < n; i++)
+        System.out.print("To print current list of integers: ");
+        for (int i = 0; i < n; i++) {
+            System.out.print("Again, ");
             list.push(getInputNumber());
+        }
 
         System.out.println("The current Stack includes numbers: ");
         getStackOfIntegers(list);
@@ -63,7 +65,9 @@ public class Assignment8 {
      * და ა.შ
      */
 
-    private static void getNum(){
+    private static void getNumsAndNames() {
+        System.out.println("--------------- Third Problem ---------------");
+        //--------------- First data structure ---------------
         ArrayList<Integer> numbers = new ArrayList<>();
         numbers.add(1);
         numbers.add(2);
@@ -75,10 +79,11 @@ public class Assignment8 {
         numbers.add(8);
         numbers.add(9);
         numbers.add(10);
+        System.out.println("The first data structure includes numbers:");
         printListIntegers(numbers);
-    }
+        System.out.println();
 
-    private static void getNumName(){
+        //--------------- Second data structure ---------------
         ArrayList<String> numNames = new ArrayList<>();
         numNames.add("One");
         numNames.add("Two");
@@ -90,13 +95,22 @@ public class Assignment8 {
         numNames.add("Eight");
         numNames.add("Nine");
         numNames.add("Ten");
+        System.out.println("The second data structure includes letters for the numbers:");
         printListOfStrings(numNames);
+        System.out.println();
+        System.out.println("The names of the numbers are: ");
+        for (int i = 0; i < numNames.size(); i++) {
+            System.out.print(numbers.get(i) + ": " + numNames.get(i));
+            System.out.println();
+        }
     }
+
 
 
 
     public static void main(String[] args) {
         getIntegerList();
+        getNumsAndNames();
     }
 
 }
