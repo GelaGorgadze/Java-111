@@ -57,6 +57,31 @@ public class Assignment8 {
         System.out.println();
     }
 
+
+
+    /*
+     * რა String-ების მიღება შეგვიძლია “A” და “B”-ს გამოყენებით,
+     * თუ სიტყვის სიგრძე იქნება მაქსიმუმ 3?
+     */
+
+    private static void getStringCombination() {
+        ArrayList<Character> list1 = new ArrayList<>();
+        ArrayList<Character> list2 = new ArrayList<>();
+        int n = getInputNumber();
+        int integer = 97;
+        char c = (char)integer;
+        String s = String.valueOf(c);
+        for (int i = 0; i < n; i++) {
+            list1.add((char)integer);
+            list2.add((char)integer);
+            System.out.println(list1.get(i) + " " + list2.get(i));
+        }
+    }
+
+
+
+
+
     /*
      * 1-დან 10-მდე რიცხვებისთვის გამოიტანეთ მათი სიტყვითი დასახელება მაგალითად:
      * 1: one
@@ -99,18 +124,17 @@ public class Assignment8 {
         printListOfStrings(numNames);
         System.out.println();
         System.out.println("The names of the numbers are: ");
-        for (int i = 0; i < numNames.size(); i++) {
+        for (int i = 0; i <= numNames.size(); i++) {
             System.out.print(numbers.get(i) + ": " + numNames.get(i));
             System.out.println();
         }
     }
 
 
-
-
     public static void main(String[] args) {
         getIntegerList();
         getNumsAndNames();
+        getStringCombination();
     }
 
 }
