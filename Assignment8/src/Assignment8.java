@@ -124,16 +124,19 @@ public class Assignment8 {
         printListOfStrings(numNames);
         System.out.println();
         System.out.println("The names of the numbers are: ");
-        for (int i = 0; i <= numNames.size(); i++) {
-            System.out.print(numbers.get(i) + ": " + numNames.get(i));
+        int k = numNames.size();
+        for (int i = 0; i < k; i++) {
+            for (int j = 0; j < k; j++) {
+                System.out.print(numbers.get(j) + ": ");
+            }
             System.out.println();
         }
     }
 
 
     public static void main(String[] args) {
-        getIntegerList();
-        getNumsAndNames();
+        /*getIntegerList();
+        getNumsAndNames();*/
         getStringCombination();
     }
 
