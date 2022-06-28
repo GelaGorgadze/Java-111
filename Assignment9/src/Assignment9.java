@@ -84,6 +84,14 @@ public class Assignment9 {
     }
 
 
+    //--------------- First problem - final result ---------------
+    private static void firstProblem() {
+        notAlone1();
+        notAlone2();
+        notAlone3();
+    }
+
+    
     public static void main(String[] args) {
         firstProblem();
     }
