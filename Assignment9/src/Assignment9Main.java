@@ -1,5 +1,5 @@
 import java.util.ArrayList;
-public class Assignment9 {
+public class Assignment9Main {
 
     //--------------- Helper Functions ---------------
     private static void printListOfIntegers(ArrayList<Integer> list) {
@@ -72,7 +72,6 @@ public class Assignment9 {
         printListOfIntegers(numList);
         System.out.println("This array's elements can't be changed:");
         printFirstProblemResult(numList);
-        System.out.println();
     }
 
 
@@ -96,6 +95,7 @@ public class Assignment9 {
         notAlone1();
         notAlone2();
         notAlone3();
+        System.out.println();
     }
 
 
@@ -142,12 +142,21 @@ public class Assignment9 {
         System.out.println("--------------- List 3 ----------------");
         printListOfInts(nums3);
         getZeroToOddFromRightSide(nums3);
+        System.out.println();
     }
 
 
+    /*
+     * შემოგვდის სტრინგი. დაწერეთ პროგრამა, რომელიც გამოიკვლევს
+     * ფრჩხილები “{“, “}”, “(“, “)”, “[“, “]” სწორადაა თუ არა გახსნილ-დახურული.
+     მაგალითად: String str = “[()]{}{[()]} -> Balanced
+     *          String str = “[(])” -> Not Balanced
+     */
+
+
     public static void main(String[] args) {
-        firstProblem();
-        secondProblem();
+        /*firstProblem();
+        secondProblem();*/
     }
 }
 

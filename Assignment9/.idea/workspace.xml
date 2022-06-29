@@ -34,8 +34,8 @@
   }
 }</component>
   <component name="RunManager">
-    <configuration name="Assignment9" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Assignment9" />
+    <configuration name="Assignment9Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Assignment9Main" />
       <module name="Assignment9" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -43,7 +43,7 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.Assignment9" />
+        <item itemvalue="Application.Assignment9Main" />
       </list>
     </recent_temporary>
   </component>
