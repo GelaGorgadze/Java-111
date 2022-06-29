@@ -2,15 +2,15 @@ import java.util.ArrayList;
 public class Assignment9 {
 
     //--------------- Helper Functions ---------------
-    private static void printListOfIntegers(ArrayList<Integer> list){
-        for (int elem: list)
+    private static void printListOfIntegers(ArrayList<Integer> list) {
+        for (int elem : list)
             System.out.print(elem + " ");
         System.out.println();
     }
 
-    private static void printListOfInts(int[] list){
+    private static void printListOfInts(int[] list) {
         System.out.println("The array's elements are: ");
-        for (int elem: list)
+        for (int elem : list)
             System.out.print(elem + " ");
         System.out.println();
     }
@@ -28,7 +28,7 @@ public class Assignment9 {
 
 
     //--------------- First list code ---------------
-    private static void notAlone1(){
+    private static void notAlone1() {
         System.out.println("--------------- List 1 ---------------");
         ArrayList<Integer> numList = new ArrayList<>();
         numList.add(1);
@@ -44,7 +44,7 @@ public class Assignment9 {
 
 
     //--------------- The 2rd list code ---------------
-    private static void notAlone2(){
+    private static void notAlone2() {
         System.out.println("--------------- List 2 ---------------");
         ArrayList<Integer> numList = new ArrayList<>();
         numList.add(1);
@@ -63,7 +63,7 @@ public class Assignment9 {
 
 
     //--------------- The 3rd list code ---------------
-    private static void notAlone3(){
+    private static void notAlone3() {
         System.out.println("--------------- List 3 ---------------");
         ArrayList<Integer> numList = new ArrayList<>();
         numList.add(3);
@@ -76,17 +76,17 @@ public class Assignment9 {
     }
 
 
-    private static void printFirstProblemResult(ArrayList<Integer> numList){
+    private static void printFirstProblemResult(ArrayList<Integer> numList) {
         int size = numList.size();
-            for (int i = 1; i < size-1; i++) {
-                if (numList.get(i) != numList.get(i - 1) || numList.get(i) != numList.get(i + 1)) {
-                    if (numList.get(i - 1) < numList.get(i + 1)) {
-                        numList.set(i, numList.get(i + 1));
-                    } else {
-                        numList.set(i, numList.get(i - 1));
-                    }
+        for (int i = 1; i < size - 1; i++) {
+            if (numList.get(i) != numList.get(i - 1) || numList.get(i) != numList.get(i + 1)) {
+                if (numList.get(i - 1) < numList.get(i + 1)) {
+                    numList.set(i, numList.get(i + 1));
+                } else {
+                    numList.set(i, numList.get(i - 1));
                 }
             }
+        }
         printListOfIntegers(numList);
     }
 
@@ -111,10 +111,10 @@ public class Assignment9 {
     private static void getZeroToOddFromRightSide(int[] nums) {
         int numsLength = nums.length;
         System.out.println("After replacing zeros: ");
-        for (int i = 0; i < numsLength; i++){
+        for (int i = 0; i < numsLength; i++) {
             if (nums[i] == 0) {
                 try {
-                    for (int j = i+1; j < numsLength; j++){
+                    for (int j = i + 1; j < numsLength; j++) {
                         if (nums[j] % 2 == 1) {
                             nums[i] = nums[j];
                         }
@@ -125,25 +125,29 @@ public class Assignment9 {
             }
         }
         printListOfInts(nums);
-        System.out.println();
     }
 
 
-    private static void secondProblem(){
+    private static void secondProblem() {
+        System.out.println("--------------- Second Problem ----------------");
         int[] nums1 = {0, 5, 0, 5};
         int[] nums2 = {0, 4, 0, 3};
         int[] nums3 = {0, 1, 0};
+        System.out.println("--------------- List 1 ----------------");
         printListOfInts(nums1);
         getZeroToOddFromRightSide(nums1);
+        System.out.println("--------------- List 2 ----------------");
         printListOfInts(nums2);
         getZeroToOddFromRightSide(nums2);
+        System.out.println("--------------- List 3 ----------------");
         printListOfInts(nums3);
         getZeroToOddFromRightSide(nums3);
-
     }
+
 
     public static void main(String[] args) {
         firstProblem();
         secondProblem();
     }
 }
+
