@@ -8,6 +8,13 @@ public class Assignment9 {
         System.out.println();
     }
 
+    private static void printListOfInts(int[] list){
+        System.out.println("The array's elements are: ");
+        for (int elem: list)
+            System.out.print(elem + " ");
+        System.out.println();
+    }
+
 
     /*
      * ვთქვათ, რომ ელემენტი “მარტოა” მაშინ, თუ ამ ელემენტის წინა და
@@ -91,8 +98,52 @@ public class Assignment9 {
         notAlone3();
     }
 
-    
+
+    /*
+     * დაწერეთ zeroMax(int[] nums) ფუნქცია, რომელშიც ყველა 0-იანი შეიცვლება
+     * მასივში ყველაზე დიდი კენტი მნიშვნელობით, რაც ამ 0-იანის მარჯვნივ დგას.
+     * მაგალითად: zeroMax([0, 5, 0, 5]) -> [5, 5, 3, 3];
+     *            zeroMax([0, 4, 0, 3]) -> [3, 4, 3, 3];
+     *            zeroMax([0, 1, 0]) -> [1, 1, 0];
+     */
+
+
+    private static void getZeroToOddFromRightSide(int[] nums) {
+        int numsLength = nums.length;
+        System.out.println("After replacing zeros: ");
+        for (int i = 0; i < numsLength; i++){
+            if (nums[i] == 0) {
+                try {
+                    for (int j = i+1; j < numsLength; j++){
+                        if (nums[j] % 2 == 1) {
+                            nums[i] = nums[j];
+                        }
+                    }
+                } catch (ArrayIndexOutOfBoundsException e) {
+                    break;
+                }
+            }
+        }
+        printListOfInts(nums);
+        System.out.println();
+    }
+
+
+    private static void secondProblem(){
+        int[] nums1 = {0, 5, 0, 5};
+        int[] nums2 = {0, 4, 0, 3};
+        int[] nums3 = {0, 1, 0};
+        printListOfInts(nums1);
+        getZeroToOddFromRightSide(nums1);
+        printListOfInts(nums2);
+        getZeroToOddFromRightSide(nums2);
+        printListOfInts(nums3);
+        getZeroToOddFromRightSide(nums3);
+
+    }
+
     public static void main(String[] args) {
         firstProblem();
+        secondProblem();
     }
 }
