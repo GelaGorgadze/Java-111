@@ -15,6 +15,16 @@ public class Assignment9Main {
         System.out.println();
     }
 
+    private static void getAlone(ArrayList<Integer> numList, int i){
+        if (numList.get(i) != numList.get(i - 1) || numList.get(i) != numList.get(i + 1)) {
+            if (numList.get(i - 1) < numList.get(i + 1)) {
+                numList.set(i, numList.get(i + 1));
+            } else {
+                numList.set(i, numList.get(i - 1));
+            }
+        }
+    }
+
 
     /*
      * ვთქვათ, რომ ელემენტი “მარტოა” მაშინ, თუ ამ ელემენტის წინა და
@@ -78,13 +88,7 @@ public class Assignment9Main {
     private static void printFirstProblemResult(ArrayList<Integer> numList) {
         int size = numList.size();
         for (int i = 1; i < size - 1; i++) {
-            if (numList.get(i) != numList.get(i - 1) || numList.get(i) != numList.get(i + 1)) {
-                if (numList.get(i - 1) < numList.get(i + 1)) {
-                    numList.set(i, numList.get(i + 1));
-                } else {
-                    numList.set(i, numList.get(i - 1));
-                }
-            }
+            getAlone(numList, i);
         }
         printListOfIntegers(numList);
     }
@@ -155,8 +159,8 @@ public class Assignment9Main {
 
 
     public static void main(String[] args) {
-        /*firstProblem();
-        secondProblem();*/
+        /*firstProblem();*/
+        secondProblem();
     }
 }
 
