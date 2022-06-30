@@ -159,7 +159,7 @@ public class Assignment9Main {
 
 
     public static void main(String[] args) {
-        /*firstProblem();*/
+        firstProblem();
         secondProblem();
     }
 }
