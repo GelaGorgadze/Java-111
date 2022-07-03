@@ -63,5 +63,37 @@ public class School {
     private ArrayList<Subject> studentList;
 
 
+    School() {
+        System.out.println("School data is being created!");
+    }
+
+    School(String name) {
+        this.name = name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+
+    public void setTeacherList(ArrayList<Subject> teacherList) {
+        this.teacherList = teacherList;
+    }
+
+    public ArrayList<Subject> teacherList() {
+        return teacherList;
+    }
+
+    public void setStudentList(ArrayList<Subject> studentList) {
+        this.studentList = studentList;
+    }
+
+    public ArrayList<Subject> studentList() {
+        return studentList;
+    }
 
 }
