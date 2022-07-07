@@ -1,55 +1,5 @@
 import java.util.ArrayList;
-
-/*
------------------------------- School Class------------------------------
--- getName()
--- მეთოდი, რომელიც დააბრუნებს სკოლის სახელი
--- setName(String newName)
--- მეთოდი, რომელიც შეცვლის სკოლის სახელს
--- getDateOfEstablishment()
--- მეთოდი, რომელიც დააბრუნებს დაარსების თარიღს (თუ
-გნებავთ სტრინგად შეინახეთ)
--- getDirectorFullName()
--- მეთოდი, რომელიც დააბრუნებს დირექტორის სახელსა და
-გვარს
--- setDirectorFullName(String fullName)
--- მეთოდი, რომელიც შეცვლის დირექტორის სახელსა და
-გვარს
--- getEmail()
--- მეთოდი, რომელიც დააბრუნებს მეილს
--- setEmail(String newEmail)
--- მეთოდი, რომელიც შეცვლის მეილს
--- getPhoneNumber()
--- მეთოდი, რომელიც დააბრუნებს ტელეფონის ნომერს
--- setPhoneNumber(String phoneNumber)
--- მეთოდი, რომელიც შეცვლის ტელეფონის ნომერს
--- getAddress()
--- მეთოდი, რომელიც დააბრუნებს მისამართს
--- setAddress()
--- მეთოდი, რომელიც სკოლას გადაიყვანს ახალ მისამართზე
--- addTeacher()
--- ახალი მასწავლებლის დამატება
--- removeTeacher(Teacher teacher)
--- მასწავლებლის განთავისუფლება
--- getTeachersList()
--- მეთოდი, რომელიც დააბრუნებს მასწავლებლების სიას
--- addStudent(Student student, int whichClass)
--- მეთოდი, რომელიც სკოლაში მიიღებს ახალ მოსწავლეს და
-ჩასვამს მას შესაბამის კლასში
--- removeStudent(int personalNumber)
--- მეთოდი, რომელსაც გადაეცემა მოსწავლის პირადი ნომერი
-და მას გაანთავისუფლებს სკოლიდან
--- removeStudent(Student student)
--- მეთოდი, რომელსაც გადაეცემა სტუდენტი და მას
-გაანთავისუფლებს სკოლიდან
--- getStudentsList()
--- მეთოდი, რომელიც დააბრუნებს სტუდენტების სრულ სიას
--- containsStudent()
--- მეთოდი, რომელიც დააბრუნებს პასუხს კითხვაზე არის თუ
-არა კონკრეტული სტუდენტი ამ სკოლის მოსწავლე
--- getStudentsCount()
--- მეთოდი, რომელიც დააბრუნებს სტუდენტების რაოდენობას
- */
+import java.util.Stack;
 
 public class School {
 
@@ -57,21 +7,17 @@ public class School {
     private String dateOfEstablishment;
     private String directorFullName;
     private String email;
-    private int phoneNumber;
+    private String phoneNumber;
     private String adress;
     private ArrayList<Subject> teacherList;;
     private ArrayList<Subject> studentList;
 
 
     School() {
-        System.out.println("School data is being created!");
+        System.out.println("New school data is being created!");
     }
 
     School(String name) {
-        this.name = name;
-    }
-
-    public void setName(String name) {
         this.name = name;
     }
 
@@ -79,21 +25,76 @@ public class School {
         return name;
     }
 
-
-    public void setTeacherList(ArrayList<Subject> teacherList) {
-        this.teacherList = teacherList;
+    public void setName(String name) {
+        this.name = name;
     }
 
-    public ArrayList<Subject> teacherList() {
+    public void getDateOfEstablishment(String dateOfEstablishment) {
+        this.dateOfEstablishment = dateOfEstablishment;
+    }
+
+    public String getDirectorFullName(String directorFullName) {
+        return directorFullName;
+    }
+
+    public String getEmail(String email) {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
+    public String getPhoneNumber(String phoneNumber) {
+        return phoneNumber;
+    }
+
+    public void setPhoneNumber(String phoneNumber) {
+        this.phoneNumber = phoneNumber;
+    }
+
+    public String getAdress(String adress) {
+        return adress;
+    }
+
+    public void setAdress(String adress) {
+        this.phoneNumber = adress;
+    }
+
+    public void addTeacher(){
+        ArrayList<Subject> teacherList = new ArrayList<>();
+    }
+
+    public void removeTeacher(){
+        Stack<Subject> teacherList = new Stack<>();
+    }
+
+    public ArrayList<Subject> getTeacherList() {
         return teacherList;
+    }
+
+    public void addStudent(Student student, int whichClass){
+
+    }
+
+    public void removeStudent(int personalNumber){
+        Stack<Subject> teacherList = new Stack<>();
+    }
+
+    public void removeStudent(Student student){
+        Stack<Subject> teacherList = new Stack<>();
     }
 
     public void setStudentList(ArrayList<Subject> studentList) {
         this.studentList = studentList;
     }
 
-    public ArrayList<Subject> studentList() {
-        return studentList;
+    public void containsStudent(){
+
+    }
+
+    public void getStudentsCount(){
+
     }
 
 }

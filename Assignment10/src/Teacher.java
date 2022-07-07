@@ -2,11 +2,58 @@ public class Teacher {
 
     private String name;
     private String lastname;
-    private int idNum;
+    private int personalNumber;
     private int age;
     private String email;
-    private int mobNum;
-    private String startDate;
-    private int subject;
+    private int phoneNumber;
+    private String dateOfEnrollment;
+    private String subject; //that the teacher teaches.
+
+
+    Teacher(String name) {
+        this.name = name;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public String getLastname() {
+        return lastname;
+    }
+
+    public int getPersonalNumber() {
+        return personalNumber;
+    }
+
+    public int getAge() {
+        return age;
+    }
+
+    public void setAge(int newAge){
+
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String newEmail) {
+        this.email = email;
+    }
+
+    public int getPhoneNumber() {
+        return phoneNumber;
+    }
+
+    public String getdateOfEnrollment() {
+        return dateOfEnrollment;
+    }
+
+    public String getSubject(){
+        return subject;
+    }
+
+    
 
 }
