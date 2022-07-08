@@ -54,12 +54,12 @@ public class Student {
         return classNumber;
     }
 
-    public int getSchoolClass() {
-        return 0;
+    public School getSchoolClass(School Class) {
+        return Class;
     }
 
     public void changeClass(SchoolClass newClass) {
-
+        this.classNumber = classNumber;
     }
 
 }

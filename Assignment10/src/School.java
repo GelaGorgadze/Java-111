@@ -28,7 +28,6 @@ public class School {
     public void setName(String name) {
         this.name = name;
     }
-
     public void getDateOfEstablishment(String dateOfEstablishment) {
         this.dateOfEstablishment = dateOfEstablishment;
     }

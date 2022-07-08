@@ -22,7 +22,7 @@ public class Subject {
     }
 
     public void changeDescription(String newDescription){
-
+        this.description = description;
     }
 
 }
