@@ -20,17 +20,9 @@ public class RegistrationErrorServlet extends HttpServlet {
         String password = request.getParameter("password");
         String repeatPassword = request.getParameter("repeat password");
 
-        if (!Objects.equals(password, repeatPassword)) {
-            //ეს პაროლები არ დაემთხვა და სცადონ თავიდან
-            //User with this username/email already exists hyperlink-ით Open Log in Page
-            RequestDispatcher rd = request.getRequestDispatcher("Registration.jsp");
+
+       RequestDispatcher rd = request.getRequestDispatcher("Registration.jsp");
             rd.include(request, response);
-        } else {
-            RequestDispatcher rd = request.getRequestDispatcher("User.jsp");
-            rd.forward(request, response);
-        }
-
-
     }
 
     public void destroy() {

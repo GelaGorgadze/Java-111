@@ -22,7 +22,7 @@ public class SQLTable extends HttpServlet {
     private static final String PROFESSION_COLLUM = "profession";
 
 
-    public static String addUser(UserClass user) throws ClassNotFoundException {
+    public static int addUser(UserClass user) throws ClassNotFoundException {
         Class.forName("com.mysql.jdbc.Driver");
         try {
             Connection connection = DriverManager.getConnection(URL, USER_NAME, PASSWORD);
@@ -50,7 +50,7 @@ public class SQLTable extends HttpServlet {
         } catch (SQLException e) {
             System.out.print("Something went wrong, please try again");
         }
-        return null;
+        return 0;
     }
 
 

@@ -12,18 +12,6 @@
     </head>
     <h1><%= "Passwords do not match, please try again" %></h1>
     <form action="registrationerror-servlet">
-        <label >Enter your username or email: </label>
-        <input type="text" name="emailorusername" placeholder="Username/Email" required><br>
-        <label >Enter your password: </label>
-        <input type="password" name="password" placeholder="Password" required><br>
-        <label >Please, confirm password: </label>
-        <input type="password" name="repeatpassword" placeholder="Repeat Password" required><br>
-        <label >Enter your name: </label>
-        <input type="text" name="firstname" placeholder="Name" required><br>
-        <label >Enter your surname: </label>
-        <input type="text" name="surname" placeholder="Surname" required><br>
-        <label >Enter Your Profession: </label>
-        <input type="text" name="profession"  placeholder="Profession"><br>
         <input type="submit" value="Register">
         <a href =Login.jsp>go back</a>
     </form>
