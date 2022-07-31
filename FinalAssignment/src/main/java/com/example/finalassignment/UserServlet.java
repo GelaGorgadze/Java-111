@@ -13,15 +13,15 @@ import java.util.Objects;
 public class UserServlet extends HttpServlet {
 
     public void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException, ServletException {
-        String firstname = request.getParameter("name");
-        String lastName = request.getParameter("surname");
-        String emailOrUsername = request.getParameter("emailOrUsername");
+        String firstname = request.getParameter("firstname");
+        String surname = request.getParameter("surname");
+        String emailOrUsername = request.getParameter("emailorusername");
         String profession = request.getParameter("profession");
         String password = request.getParameter("password");
         String repeatPassword = request.getParameter("repeatpassword");
 
         firstname+= "your information has been updated!";
-        request.setAttribute("myname", firstname);
+        request.setAttribute("firstname", firstname);
 
         RequestDispatcher dispatcher = request.getRequestDispatcher("User.jsp");
         dispatcher.forward(request, response);

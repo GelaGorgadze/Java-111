@@ -10,24 +10,24 @@ import java.io.IOException;
 
 @WebServlet(name = "loginServlet", value = "/login-servlet")
 public class LoginServlet extends HttpServlet {
-
-
     public void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException, ServletException {
-
-        /*String amogebuliEmail = request.getParameter("email"); //requests moyveba parametrad (field id);
-        amogebuliEmail += "Welcome";
-        request.setAttribute("chemiEmail", amogebuliEmail);*/
-
+        UserClass user = new UserClass();
         String userName = request.getParameter("emailorusername");
         String password = request.getParameter("password");
 
-        if (userName.equals("admin") && password.equals("admin")) {
-            RequestDispatcher dispatcher = request.getRequestDispatcher("User.jsp");
-            dispatcher.forward(request, response);
-        } else {
-            RequestDispatcher dispatcher = request.getRequestDispatcher("LoginError.jsp");
-            dispatcher.forward(request, response);
+        try {
+            user = SQLTable.checkUser(userName, password);
+        } catch (ClassNotFoundException e) {
+            System.out.print("Something went wrong, please try again");;
         }
+
+        RequestDispatcher dispatcher;
+        if (user !=null /*|| userName.equals("admin") && password.equals("admin")*/) {
+            dispatcher = request.getRequestDispatcher("User.jsp");
+        } else {
+            dispatcher = request.getRequestDispatcher("LoginError.jsp");
+        }
+        dispatcher.forward(request, response);
 
     }
 

@@ -48,6 +48,11 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "WebServerToolWindowFactoryState": "false",
     "last_opened_file_path": "E:/Downloads/[0User Files]/Documents/GitHub/Java-111/FinalAssignment"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mysql"
+    ]
   }
 }]]></component>
   <component name="RecentsManager">
@@ -105,7 +110,7 @@
       <updated>1659219800165</updated>
       <workItem from="1659219801688" duration="1663000" />
       <workItem from="1659254475907" duration="5030000" />
-      <workItem from="1659266084716" duration="1802000" />
+      <workItem from="1659266084716" duration="13527000" />
     </task>
     <servers />
   </component>

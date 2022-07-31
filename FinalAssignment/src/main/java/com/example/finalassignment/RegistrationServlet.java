@@ -13,14 +13,24 @@ import java.util.Objects;
 public class RegistrationServlet extends HttpServlet {
 
     public void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException, ServletException {
-        String name = request.getParameter("name");
-        String lastName = request.getParameter("surname");
-        String emailOrUsername = request.getParameter("emailorusername");
+        UserClass user = new UserClass();
+        user.setName(request.getParameter("name"));
+        user.setSurname(request.getParameter("surname"));
+        user.setUsername(request.getParameter("emailorusername"));
+        user.setPassword(request.getParameter("password"));
+        user.setProfession(request.getParameter("profession"));
+
         String password = request.getParameter("password");
         String repeatPassword = request.getParameter("repeatpassword");
 
+        String i = null;
+        try {
+            i = SQLTable.addUser(user);
+        } catch (ClassNotFoundException e) {
+            System.out.print("Something went wrong, please try again");
+        }
 
-        if (!Objects.equals(password, repeatPassword)) {
+        if (i != null && !Objects.equals(password, repeatPassword)) {
             //User with this username/email already exists hyperlink-ით Open Log in Page
             RequestDispatcher rd = request.getRequestDispatcher("RegistrationError.jsp");
             rd.include(request, response);
@@ -29,10 +39,6 @@ public class RegistrationServlet extends HttpServlet {
             rd.forward(request, response);
         }
 
-
-        /*String amogebuliEmail = request.getParameter("email"); //requests moyveba parametrad (field id);
-        amogebuliEmail += " Welcome to my stupid website";
-        request.setAttribute("chemiEmail", amogebuliEmail);*/
 
     }
 
