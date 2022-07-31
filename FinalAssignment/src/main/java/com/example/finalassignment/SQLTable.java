@@ -26,14 +26,13 @@ public class SQLTable extends HttpServlet {
         Class.forName("com.mysql.jdbc.Driver");
         try {
             Connection connection = DriverManager.getConnection(URL, USER_NAME, PASSWORD);
-/*            String db = "create database " + DATABASE_NAME;
+            String db = "create database " + DATABASE_NAME;
             String dbUsage = "use " + DATABASE_NAME;
             String table = "create table user (id int NOT NULL AUTO_INCREMENT, firstname varchar(20), surname varchar(20), emailorusername varchar(20), password varchar(20), profession varchar(20), PRIMARY KEY (id))";
-            */
             String statement = "insert into user (id, firstname, surname, emailorusername, password, profession) values (?, ?, ?, ?, ?, ?)";
-/*            PreparedStatement preparedDatabase = connection.prepareStatement(db);
+            PreparedStatement preparedDatabase = connection.prepareStatement(db);
             PreparedStatement databaseUsage = connection.prepareStatement(dbUsage);
-            PreparedStatement preparedStatement1 = connection.prepareStatement(table);*/
+            PreparedStatement preparedStatement1 = connection.prepareStatement(table);
             PreparedStatement preparedStatement2 = connection.prepareStatement(statement);
             preparedStatement2.setInt(1, user.getId());
             preparedStatement2.setString(2, user.getName());
@@ -42,9 +41,9 @@ public class SQLTable extends HttpServlet {
             preparedStatement2.setString(5, user.getPassword());
             preparedStatement2.setString(6, user.getProfession());
 
-/*            preparedDatabase.executeUpdate();
+            preparedDatabase.executeUpdate();
             databaseUsage.executeUpdate();
-            preparedStatement1.executeUpdate();*/
+            preparedStatement1.executeUpdate();
             preparedStatement2.executeUpdate();
 
         } catch (SQLException e) {
@@ -56,20 +55,14 @@ public class SQLTable extends HttpServlet {
 
     public static UserClass checkUser(String emailorusername, String password) throws ClassNotFoundException {
         Class.forName("com.mysql.jdbc.Driver");
-        UserClass user = null;
+        UserClass user;
         try {
             Connection connection = DriverManager.getConnection(URL, USER_NAME, PASSWORD);
-            /*String db = "create database " + DATABASE_NAME;
-            String dbUsage = "use " + DATABASE_NAME;*/
             String statement = "Select * from user where (emailorusername, password) values (?, ?)";
-            /*PreparedStatement preparedDatabase = connection.prepareStatement(db);
-            PreparedStatement databaseUsage = connection.prepareStatement(dbUsage);*/
             PreparedStatement preparedStatement = connection.prepareStatement(statement);
             preparedStatement.setString(1, emailorusername);
             preparedStatement.setString(2, password);
-
-            /*preparedDatabase.executeUpdate();
-            databaseUsage.executeUpdate();*/
+            
             ResultSet rs = preparedStatement.executeQuery();
 
             while(rs.next()){
@@ -85,7 +78,6 @@ public class SQLTable extends HttpServlet {
         } catch (SQLException e) {
             System.out.print("Something went wrong, please try again");
         }
-        return user;
+        return null;
     }
-
 }

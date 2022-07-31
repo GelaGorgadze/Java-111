@@ -21,15 +21,15 @@ public class LoginServlet extends HttpServlet {
             System.out.print("Something went wrong, please try again");;
         }
 
-        int i = 0;
+        UserClass i = null;
         try {
-            i = SQLTable.addUser(user);
+            i = SQLTable.checkUser(request.getParameter("emailorusername"), request.getParameter("password"));
         } catch (ClassNotFoundException e) {
             System.out.print("Something went wrong, please try again");
         }
 
         RequestDispatcher dispatcher;
-        if (i > 0) {
+        if (i != null) {
             dispatcher = request.getRequestDispatcher("User.jsp");
         } else {
             dispatcher = request.getRequestDispatcher("LoginError.jsp");

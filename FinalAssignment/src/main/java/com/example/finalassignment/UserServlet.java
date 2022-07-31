@@ -20,8 +20,9 @@ public class UserServlet extends HttpServlet {
         String password = request.getParameter("password");
         String repeatPassword = request.getParameter("repeatpassword");
 
-        firstname+= "your information has been updated!";
         request.setAttribute("firstname", firstname);
+        surname+= "! your information has been updated!";
+        request.setAttribute("surname", surname);
 
         RequestDispatcher dispatcher = request.getRequestDispatcher("User.jsp");
         dispatcher.forward(request, response);
