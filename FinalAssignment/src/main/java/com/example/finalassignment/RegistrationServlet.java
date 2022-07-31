@@ -28,22 +28,8 @@ public class RegistrationServlet extends HttpServlet {
         request.setAttribute("firstname", firstname);
         request.setAttribute("surname", surname);
 
-        /*String i = null;
-        try {
-            i = SQLTable.addUser(user);
-        } catch (ClassNotFoundException e) {
-            System.out.print("Something went wrong, please try again");
-        }*/
-
-        int i = 0;
-        try {
-            i = SQLTable.addUser(user);
-        } catch (ClassNotFoundException e) {
-            System.out.print("Something went wrong, please try again");
-        }
-
         RequestDispatcher dispatcher;
-        if (i > 0 && Objects.equals(password, repeatPassword)) {
+        if (Objects.equals(password, repeatPassword)) {
             //User with this username/email already exists hyperlink-ით Open Log in Page
             dispatcher = request.getRequestDispatcher("User.jsp");
         } else {
