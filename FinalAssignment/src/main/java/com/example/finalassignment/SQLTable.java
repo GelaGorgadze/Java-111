@@ -13,14 +13,6 @@ public class SQLTable extends HttpServlet {
     private static final String URL = "jdbc:mysql://localhost:" + PORT + "/" + DATABASE_NAME;
     private static final String USER_NAME = "root";
     private static final String PASSWORD = "Ge|son@2011";
-    private static final String TABLE_NAME = "UserClass";
-    private static final String ID_COLUMN = "id";
-    private static final String FIRST_NAME_COLUMN = "firstname";
-    private static final String SURNAME_COLUM = "surname";
-    private static final String USERNAME_COLUM = "emailorusername";
-    private static final String PASSWORD_COLUM = "password";
-    private static final String PROFESSION_COLLUM = "profession";
-
 
     public static int addUser(UserClass user) throws ClassNotFoundException {
         Class.forName("com.mysql.jdbc.Driver");
@@ -47,7 +39,7 @@ public class SQLTable extends HttpServlet {
             preparedStatement2.executeUpdate();
 
         } catch (SQLException e) {
-            System.out.print("Something went wrong, please try again");
+            System.out.println("Something went wrong, please try again");
         }
         return 0;
     }
@@ -62,7 +54,7 @@ public class SQLTable extends HttpServlet {
             PreparedStatement preparedStatement = connection.prepareStatement(statement);
             preparedStatement.setString(1, emailorusername);
             preparedStatement.setString(2, password);
-            
+
             ResultSet rs = preparedStatement.executeQuery();
 
             while(rs.next()){
@@ -75,8 +67,10 @@ public class SQLTable extends HttpServlet {
                 user.setProfession(rs.getString("profession"));
             }
 
+            preparedStatement.executeQuery();
+
         } catch (SQLException e) {
-            System.out.print("Something went wrong, please try again");
+            System.out.println("Something went wrong, please try again");
         }
         return null;
     }

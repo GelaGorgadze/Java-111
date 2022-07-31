@@ -18,8 +18,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Jsp File" />
         <option value="Class" />
+        <option value="Jsp File" />
       </list>
     </option>
   </component>
@@ -47,7 +47,7 @@
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "WebServerToolWindowFactoryState": "false",
-    "last_opened_file_path": "E:/Downloads/[0User Files]/Documents/GitHub/Java-111/FinalAssignment"
+    "last_opened_file_path": "E:/Downloads/[0User Files]/Documents/GitHub/demo1"
   },
   "keyToStringList": {
     "DatabaseDriversLRU": [
@@ -125,7 +125,7 @@
       <updated>1659219800165</updated>
       <workItem from="1659219801688" duration="1663000" />
       <workItem from="1659254475907" duration="5030000" />
-      <workItem from="1659266084716" duration="18580000" />
+      <workItem from="1659266084716" duration="21876000" />
     </task>
     <servers />
   </component>

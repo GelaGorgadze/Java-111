@@ -10,9 +10,9 @@
     <head>
         <title>Registration Error</title>
     </head>
-    <h1><%= "Passwords do not match, please try again" %></h1>
+    <h1><%= "Passwords do not match, please try again." %></h1>
     <form action="registrationerror-servlet">
-        <input type="submit" value="Register">
-        <a href =Login.jsp>go back</a>
+        <input type="submit" value="Go back">
+        <a href =Login.jsp>Log in</a>
     </form>
 </html>

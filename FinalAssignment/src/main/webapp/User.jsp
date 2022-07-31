@@ -10,7 +10,8 @@
     <head>
         <title>User Page</title>
     </head>
-    <h1><%= "Welcome " + request.getAttribute("firstname") + " " + request.getAttribute("surname") %></h1>
+    <h1><%= "Welcome! " + request.getAttribute("firstname") + " " + request.getAttribute("surname") %></h1>
+    <h1><%= " " %></h1>
     <form action="user-servlet">
         <label >Enter your username or email: </label>
         <input type="text" name="emailorusername" placeholder="Username/Email" required><br>

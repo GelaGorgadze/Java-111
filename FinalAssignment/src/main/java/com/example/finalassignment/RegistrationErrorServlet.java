@@ -13,14 +13,6 @@ import java.util.Objects;
 public class RegistrationErrorServlet extends HttpServlet {
 
     public void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException, ServletException {
-
-        String name = request.getParameter("name");
-        String lastName = request.getParameter("surname");
-        String emailOrUsername = request.getParameter("emailOrUsername");
-        String password = request.getParameter("password");
-        String repeatPassword = request.getParameter("repeat password");
-
-
        RequestDispatcher rd = request.getRequestDispatcher("Registration.jsp");
             rd.include(request, response);
     }
