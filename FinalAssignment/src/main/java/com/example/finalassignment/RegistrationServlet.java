@@ -15,15 +15,14 @@ public class RegistrationServlet extends HttpServlet {
     public void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException, ServletException {
         String name = request.getParameter("name");
         String lastName = request.getParameter("surname");
-        String emailOrUsername = request.getParameter("emailOrUsername");
+        String emailOrUsername = request.getParameter("emailorusername");
         String password = request.getParameter("password");
-        String repeatPassword = request.getParameter("repeat password");
+        String repeatPassword = request.getParameter("repeatpassword");
 
 
         if (!Objects.equals(password, repeatPassword)) {
-            //ეს პაროლები არ დაემთხვა და სცადონ თავიდან
             //User with this username/email already exists hyperlink-ით Open Log in Page
-            RequestDispatcher rd = request.getRequestDispatcher("Registration.jsp");
+            RequestDispatcher rd = request.getRequestDispatcher("RegistrationError.jsp");
             rd.include(request, response);
         } else {
             RequestDispatcher rd = request.getRequestDispatcher("User.jsp");

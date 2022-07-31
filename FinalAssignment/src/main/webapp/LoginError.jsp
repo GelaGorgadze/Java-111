@@ -11,10 +11,10 @@
   <h1><%= "Either username or password was incorrect, please try again" %>
   </h1>
   <form action="login-servlet">
-    <label >Email or username: </label>
-    <input type="text" name="email or username" required><br>
-    <label for="password">Password: </label>
-    <input type="password" id="password" name="password" required><br>
+    <label >Enter your username or email: </label>
+    <input type="text" name="emailorusername" required><br>
+    <label >Enter your password: </label>
+    <input type="password" name="password" required><br>
     <input type="submit" value="Login">
     <a href="Registration.jsp">Register </a>
   </form>

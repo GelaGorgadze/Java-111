@@ -10,22 +10,21 @@
     <head>
         <title>User Page</title>
     </head>
-    <h1><%= "Welcome" + "name" + " " + "surname" %>
-    <h1>
+    <h1><%= "Welcome" + request.getAttribute("firstname") + " " + request.getAttribute("lastName") %></h1>
     <form action="user-servlet">
+        <label >Enter your username or email: </label>
+        <input type="text" name="emailorusername" placeholder="Username/Email" required><br>
+        <label >Enter your password: </label>
+        <input type="password" name="password" placeholder="Password" required><br>
+        <label >Please, confirm password: </label>
+        <input type="password" name="repeatpassword" placeholder="Repeat Password" required><br>
         <label >Enter your name: </label>
         <input type="text" id="name" placeholder="Name" required><br>
         <label >Enter your surname: </label>
-        <input type="text" id="surName" placeholder="Surname" required><br>
-        <label >Enter your username or email: </label>
-        <input type="text" id="emailOrUsername" name="emailOrUsername" placeholder="emailOrUsername" required><br>
-        <label >Enter your password: </label>
-        <input type="password" id="password" placeholder="Password" required><br>
-        <label >“Please, confirm password: </label>
-        <input type="password" id="repeatpassword" placeholder="Repeat Password" required><br>
+        <input type="text" name="surName" placeholder="Surname" required><br>
         <label >Enter Your Profession: </label>
-        <input type="text" id="profession"  placeholder="Profession"><br>
-        <input type="submit" value="Update">
-        <a href =Login.jsp>Log Out</a>
+        <input type="text" name="profession"  placeholder="Profession"><br>
+        <input type="submit" value="Register">
+        <a href =Login.jsp>go back</a>
     </form>
 </html>

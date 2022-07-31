@@ -1,5 +1,7 @@
 package com.example.finalassignment;
 
+import javax.servlet.RequestDispatcher;
+import javax.servlet.ServletException;
 import javax.servlet.annotation.WebServlet;
 import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
@@ -10,15 +12,21 @@ import java.io.IOException;
 public class LoginServlet extends HttpServlet {
 
 
-    public void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException {
+    public void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException, ServletException {
 
-        String userName = request.getParameter("emailOrUsername");
+        /*String amogebuliEmail = request.getParameter("email"); //requests moyveba parametrad (field id);
+        amogebuliEmail += "Welcome";
+        request.setAttribute("chemiEmail", amogebuliEmail);*/
+
+        String userName = request.getParameter("emailorusername");
         String password = request.getParameter("password");
 
         if (userName.equals("admin") && password.equals("admin")) {
-            response.sendRedirect("User.jsp");
+            RequestDispatcher dispatcher = request.getRequestDispatcher("User.jsp");
+            dispatcher.forward(request, response);
         } else {
-            response.sendRedirect("LoginError.jsp");
+            RequestDispatcher dispatcher = request.getRequestDispatcher("LoginError.jsp");
+            dispatcher.forward(request, response);
         }
 
     }

@@ -10,9 +10,9 @@
 <html>
     <form action="login-servlet">
         <label >Enter your username or email: </label>
-        <input type="text" name="emailOrUsername" required><br>
-        <label for="password">Enter your password: </label>
-        <input type="password" id="password" name="password" required><br>
+        <input type="text" name="emailorusername" required><br>
+        <label >Enter your password: </label>
+        <input type="password" name="password" required><br>
         <input type="submit" value="Login">
         <a href="Registration.jsp">Register </a>
     </form>
